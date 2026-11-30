@@ -4,7 +4,7 @@ FoodBridge: A surplus food donation and redistribution platform connecting food 
 
 FoodBridge connects restaurants, event organizers, and households with surplus food directly to local NGOs, shelters, and people in need—helping reduce food waste and fight hunger.
 
-🌐 **Live Website:** https://google.com
+🌐 **Live Website:** https://sites.google.com/view/foodbridge-surplusfood/full-page-embed
 
 ### Key Features
 * **Easy Food Listing:** Donors can quickly share details about available surplus food.
